@@ -1,0 +1,51 @@
+# Source: Crossref, 2026-12-03. `lead: true` marks first-author papers.
+papers:
+  - year: 2026
+    title: Buoyancy-driven secondary flows and momentum redistribution in high-pressure transcritical duct turbulence
+    authors: C. Monteiro, G. Barea, L. Jofre
+    venue: Physics of Fluids 38, 065127
+    short: PoF
+    doi: 10.1063/5.0337547
+  - year: 2026
+    title: Physics-driven efficient modeling of pseudo-boiling regions in transcritical wall-bounded flows for thermal management applications
+    authors: R. El Mansy, G. Barea, L. Jofre
+    venue: International Journal of Thermofluids 34, 101635
+    short: IJTF
+    doi: 10.1016/j.ijft.2026.101635
+  - year: 2026
+    title: Spectral characterization of thermo-fluid structures in wall-bounded high-pressure transcritical turbulence
+    authors: G. Barea, L. Jofre
+    venue: Physics of Fluids 38, 015184
+    short: PoF
+    doi: 10.1063/5.0308510
+    lead: true
+  - year: 2025
+    title: Thermal effects on high-pressure transcritical wall-bounded turbulence
+    authors: R. El Mansy, G. Barea, F. Mellibovsky, L. Jofre
+    venue: Physics of Fluids 37, 105119
+    short: PoF
+    doi: 10.1063/5.0296855
+  - year: 2024
+    title: Proper orthogonal decomposition of wall-bounded high-pressure transcritical fluids
+    authors: G. Barea, L. Jofre
+    venue: Physics of Fluids 36, 105175
+    short: PoF
+    doi: 10.1063/5.0234212
+    lead: true
+  - year: 2023
+    title: Multiscale flow topologies in microconfined high-pressure transcritical fluid turbulence
+    authors: G. Barea, N. Masclans, L. Jofre
+    venue: Physical Review Fluids 8, 054608
+    short: PRF
+    doi: 10.1103/physrevfluids.8.054608
+    lead: true
+thesis:
+  - title: "Wall-bounded supercritical fluid turbulence: flow topology & modal decomposition"
+    venue: PhD thesis, UPC BarcelonaTech
+    short: PhD
+    doi: 10.5821/dissertation-2117-464711
+data:
+  - title: Minimal Flow Unit Database of High-Pressure Transcritical Fluid Turbulence
+    venue: figshare+ · BLASTNet
+    short: DATA
+    doi: 10.25452/figshare.plus.29787812.v1

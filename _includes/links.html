@@ -1,0 +1,9 @@
+{%- assign a = site.author -%}
+<ul class="links">
+  <li><a href="mailto:{{ a.email }}">{% include icons.html name="mail" %}<span>Email</span></a></li>
+  <li><a href="https://www.linkedin.com/in/{{ a.linkedin }}">{% include icons.html name="linkedin" %}<span>LinkedIn</span></a></li>
+  <li><a href="https://github.com/{{ a.github }}">{% include icons.html name="github" %}<span>GitHub</span></a></li>
+  {%- if a.scholar != "" %}<li><a href="{{ a.scholar }}">{% include icons.html name="scholar" %}<span>Scholar</span></a></li>{% endif %}
+  <li><a href="https://doi.org/10.25452/figshare.plus.29787812.v1">{% include icons.html name="data" %}<span>Open data</span></a></li>
+  <li><a href="{{ '/cv/' | relative_url }}">{% include icons.html name="cv" %}<span>CV</span></a></li>
+</ul>

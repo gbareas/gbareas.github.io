@@ -1,0 +1,50 @@
+experience:
+  - when: 2026 – now
+    role: Research Engineer, ERC Proof-of-Concept lead
+    where: UPC BarcelonaTech
+    points:
+      - Lead the technical and scientific execution of an ERC-funded Proof of Concept on supercritical-CO₂ nozzles, with a team of seven, the budget and suppliers.
+      - Parametric CFD design studies of the nozzles (Python, SU2, then large runs on the in-house GPU solver RHEA).
+      - Writing two papers from my PhD database, a parametric reduced-order model and a benchmark of neural-operator architectures.
+  - when: 2024 – now
+    role: Lecturer, Fluid Mechanics
+    where: UPC BarcelonaTech
+    points:
+      - BSc and MSc teaching in fluid mechanics and systems modelling, including Ansys Fluent labs.
+      - Supervised 6 BSc and MSc theses.
+  - when: 2023 – 2026
+    role: PhD Researcher, data-driven CFD
+    where: UPC BarcelonaTech
+    points:
+      - DNS of turbulent heat transfer in supercritical-CO₂ channel flows on HPC and multi-GPU nodes; reproducible Python pipelines for the multi-TB output.
+      - Ported the in-house C++ solver RHEA to GPUs (OpenACC, plus a CUDA version), about 20× faster, and extended it to complex geometries.
+      - Released an open DNS database through BLASTNet (Stanford CTR).
+      - 3 first-author papers (Physical Review Fluids, Physics of Fluids) and 3 co-authored.
+  - when: 2022 – 2023
+    role: Research Assistant, GReCEF group
+    where: UPC BarcelonaTech
+    points:
+      - DNS of confined supercritical turbulence and the Python post-processing for it.
+  - when: 2020 – 2021
+    role: Product Development Engineer
+    where: IPD Dental Group
+    points:
+      - Static and dynamic fatigue tests to FDA protocols; reverse engineering with metrology and SolidWorks; production tracking of 2,000+ references in ERP.
+education:
+  - when: 2023 – 2026
+    role: PhD, Fluid Mechanics (cum laude)
+    where: UPC BarcelonaTech
+  - when: 2021 – 2022
+    role: MSc, Research in Mechanical Engineering
+    where: UPC BarcelonaTech
+    points:
+      - Thesis on velocity-gradient invariants in confined supercritical turbulence (DNS + Python).
+skills:
+  - area: Scientific ML
+    items: PyTorch, neural operators (FNO, WNO, DeepONet), autoencoders, PCA/POD/SPOD, scikit-learn, MLflow, uncertainty and OOD evaluation
+  - area: Simulation & HPC
+    items: CFD/DNS, C++, MPI, OpenACC, CUDA, multi-GPU Linux clusters, SU2, Ansys Fluent
+  - area: Software
+    items: Python packaging, pytest, Docker, GitHub Actions, HDF5, reproducible pipelines
+  - area: Agents
+    items: Claude Code skills, agents and plugins for research review and figure checking

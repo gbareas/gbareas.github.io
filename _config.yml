@@ -1,0 +1,21 @@
+title: Guillem Barea
+description: Research engineer building ML surrogates for physics simulation, and the tests that say when to trust them.
+url: https://gbareas.github.io
+baseurl: ""
+author:
+  name: Guillem Barea
+  role: Research Engineer · Scientific ML for physics simulation
+  location: Barcelona
+  email: guillembarea.s@gmail.com
+  github: gbareas
+  linkedin: guillem-barea
+  scholar: "https://scholar.google.com/citations?user=vnk0lPEAAAAJ&hl=en"
+  orcid: ""     # TODO: ORCID iD
+nav:
+  - { title: about, url: / }
+  - { title: projects, url: /projects/ }
+  - { title: publications, url: /publications/ }
+  - { title: experiments, url: /experiments/ }
+  - { title: cv, url: /cv/ }
+markdown: kramdown
+exclude: [README.md, Gemfile, Gemfile.lock, vendor]

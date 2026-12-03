@@ -1,0 +1,49 @@
+featured:
+  - name: METIS
+    repo: gbareas/METIS
+    image: metis.png
+    bg: "#ffffff"
+    tagline: ML engine for high-fidelity simulation data
+    summary: >-
+      Turns multi-GB direct numerical simulations of supercritical-CO₂ flow into validated physics features,
+      reproducible ML experiments and reports, and decides when a fast neural-operator surrogate can be trusted.
+    proof:
+      - "Thermal regime recovered in <b>7 of 9</b> held-out cases from physics features (chance: 3 of 9)."
+      - "Surrogate error jumps from <b>~0.37 to ~0.92</b> across the pseudo-critical point; METIS turns that into a rule that routes those cases back to the solver."
+      - "<b>2 documented negative results</b>, 250+ tests, and a <code>docker run</code> demo that needs no data, GPU or API key."
+    stack: [Python, PyTorch, scikit-learn, MLflow, HDF5, Docker, GitHub Actions]
+  - name: braindance
+    repo: gbareas/braindance
+    image: braindance.jpg
+    bg: "#000000"
+    tagline: Publication-ready figures, checked against their data
+    summary: >-
+      A house style for scientific figures (LaTeX text, journal column widths, colour-blind-safe colours, vector PDF)
+      plus measured checks that compare what is drawn with the data file it came from. Ships as a Python package and
+      as a Claude Code plugin with a skill and a reviewer agent.
+    stack: [Python, matplotlib, pytest, Claude Code plugin]
+  - name: ripperdoc
+    repo: gbareas/ripperdoc
+    image: ripperdoc.jpg
+    bg: "#000000"
+    tagline: A research-supervisor agent for Claude Code
+    summary: >-
+      Questions results before anyone trusts them: traces each key number to the code and equation behind it,
+      recomputes it in a read-only sandbox, and returns an accept / revise / reject verdict. Two reviewers on
+      different models; blocking issues are merged as a union, never averaged.
+    stack: [Claude Code agent, Python, JSON Schema, bubblewrap]
+tools:
+  - name: RHEA_to_POD
+    repo: gbareas/RHEA_to_POD
+    summary: Proper orthogonal decomposition of large simulation datasets from the RHEA solver.
+  - name: RHEA_to_SPOD
+    repo: gbareas/RHEA_to_SPOD
+    summary: Spectral POD of the same data, to find coherent structures by frequency.
+  - name: Minimal Flow Unit DNS database
+    url: https://doi.org/10.25452/figshare.plus.29787812.v1
+    summary: Open database of high-pressure transcritical turbulence, part of the BLASTNet ecosystem (Stanford CTR).
+building:
+  - name: Neural-operator benchmark
+    summary: FNO, WNO, DeepONet and U-Net as surrogates for near-critical flows, compared on the same data and splits.
+  - name: Virtual-sensor forecasting in METIS
+    summary: 30 sensor channels from 5 virtual probes across 11 simulations, with leakage-safe chronological splits.
