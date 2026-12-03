@@ -19,8 +19,8 @@ title: about
 
 <section class="stats" aria-label="At a glance">
   <div><b>20×</b><span>speed-up from porting an in-house C++ flow solver to GPUs</span></div>
-  <div><b>3</b><span>first-author papers in Physical Review Fluids and Physics of Fluids</span></div>
-  <div><b>7</b><span>people on the ERC Proof of Concept I lead</span></div>
+  <a href="{{ '/publications/' | relative_url }}"><b>6</b><span>peer-reviewed papers, 3 as first author →</span></a>
+  <a href="{{ '/projects/#erc-proof-of-concept' | relative_url }}"><b>Team of 7</b><span>Technical leadership of an ERC Proof of Concept →</span></a>
 </section>
 
 <section>
