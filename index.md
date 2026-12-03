@@ -7,7 +7,8 @@ title: about
   <div class="hero-text">
     <h1 class="name">{{ a.name }}</h1>
     <p class="subtitle">Research engineer in scientific ML for physics simulation · PhD, UPC BarcelonaTech</p>
-    <p>I build ML surrogates for expensive physics simulations, and the tests that say when to trust them. I also generate the multi-terabyte simulation data they are checked against. I hold a PhD (cum laude) in data-driven fluid mechanics from <a href="https://www.upc.edu/en">UPC BarcelonaTech</a>, and I currently lead the technical work of an ERC-funded Proof of Concept with a team of seven.</p>
+    <p>My background is in fluid mechanics, where I work with large simulation datasets, develop machine-learning models, and build reproducible analysis tools. My work spans generating data on high-performance computers, extracting useful structure, and evaluating how models behave beyond their training conditions.</p>
+    <p>I hold a PhD from <a href="https://www.upc.edu/en">UPC BarcelonaTech</a> and currently lead the technical work of an ERC-funded Proof of Concept developing propulsion technology for small satellites, managing a team of seven: predoctoral and postdoctoral researchers, and bachelor's and master's students. Alongside hands-on development, I coordinate numerical and experimental work, mentor researchers, and help decide what to build and validate next.</p>
     <p class="open-to"><strong>Open to</strong> Applied Scientist, Research Scientist and Scientific ML Engineer roles where physics meets machine learning: simulation surrogates, engineering design, energy, aerospace and climate. Based in Barcelona, hybrid or remote.</p>
     {% include links.html %}
   </div>
